@@ -1,4 +1,5 @@
-name: Build GoBel APK
+- name: Create Android project files
+        run: flutter create --project-name gobel_app --platforms=android .name: Build GoBel APK
 
 on:
   workflow_dispatch:
